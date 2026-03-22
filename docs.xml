@@ -1,0 +1,17 @@
+<documentation>
+  <section>
+    <title> Introduction </title>
+    <content> This tool helps engineers simulate circuits </content>
+  </section>
+
+  <section>
+    <title> Installation </title>
+    <content> Download and run the installer </content>
+  </section>
+
+  <section>
+    <title> Usage </title>
+    <content> Run the main script with proper configs  </content>
+  </section>
+</documentation>
+
